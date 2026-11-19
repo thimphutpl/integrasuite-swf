@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "creation": "2018-04-30 19:04:26.924413",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "reference_document",
+  "relationship",
+  "cid_no",
+  "full_name",
+  "column_break_10",
+  "f_remarks",
+  "deceased",
+  "section_break_7",
+  "sws_event",
+  "column_break_9",
+  "claim_amount",
+  "column_break_11",
+  "amount"
+ ],
+ "fields": [
+  {
+   "description": "Should be maintained during Family Details in Employee Master",
+   "fieldname": "reference_document",
+   "fieldtype": "Link",
+   "label": "Reference Document",
+   "options": "SWS Membership Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "reference_document.relationship",
+   "fieldname": "relationship",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Relationship",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "reference_document.cid_no",
+   "fieldname": "cid_no",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "CID No./Passport /Work Permit"
+  },
+  {
+   "fetch_from": "reference_document.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Full Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "f_remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "default": "0",
+   "fetch_from": "sws_event.deceased",
+   "fieldname": "deceased",
+   "fieldtype": "Check",
+   "label": "Deceased",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sws_event",
+   "fieldtype": "Link",
+   "label": "Reason for Claim ",
+   "options": "SWS Event",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claim_amount",
+   "fieldtype": "Currency",
+   "label": "Claim Amount",
+   "options": "SWS Event",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Actual Amount (Approved by Committee)",
+   "permlevel": 2
+  }
+ ],
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-17 22:24:44.857301",
+ "modified_by": "Administrator",
+ "module": "Sws",
+ "name": "SWS Application Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

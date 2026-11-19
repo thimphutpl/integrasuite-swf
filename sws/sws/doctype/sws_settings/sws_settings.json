@@ -1,0 +1,165 @@
+{
+ "creation": "2018-04-30 19:41:37.357836",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_1",
+  "salary_component",
+  "column_break_6",
+  "registration_fee",
+  "max_contribution",
+  "sb_registration_details",
+  "html_immediate",
+  "cont_type_immediate",
+  "cont_immediate",
+  "immediate",
+  "column_break_3",
+  "html_nonimmediate",
+  "cont_type_nonimmediate",
+  "cont_nonimmediate",
+  "nonimmediate",
+  "sws_account_section",
+  "bank",
+  "account_name",
+  "column_break_19",
+  "bank_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "GENERAL SETTINGS"
+  },
+  {
+   "fieldname": "salary_component",
+   "fieldtype": "Link",
+   "label": "Salary Component",
+   "options": "Salary Component"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "registration_fee",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Registration Fee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "max_contribution",
+   "fieldtype": "Currency",
+   "label": "Max. Contribution/month"
+  },
+  {
+   "fieldname": "sb_registration_details",
+   "fieldtype": "Section Break",
+   "label": "Contribution Settings"
+  },
+  {
+   "fieldname": "html_immediate",
+   "fieldtype": "HTML",
+   "options": "<h6 class=\"form-section-heading \">Contribution for Immediate Family Members</h6>"
+  },
+  {
+   "fieldname": "cont_type_immediate",
+   "fieldtype": "Select",
+   "label": "Contribution Type",
+   "options": "\nFlat\nPer Head"
+  },
+  {
+   "fieldname": "cont_immediate",
+   "fieldtype": "Currency",
+   "label": "Contribution/month"
+  },
+  {
+   "fieldname": "immediate",
+   "fieldtype": "Table MultiSelect",
+   "label": "Members covered in this plan",
+   "options": "SWS Contribution Immediate"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "html_nonimmediate",
+   "fieldtype": "HTML",
+   "options": "<h6 class=\"form-section-heading \">Contribution for Non-Immediate Family Members</h6>"
+  },
+  {
+   "fieldname": "cont_type_nonimmediate",
+   "fieldtype": "Select",
+   "label": "Contribution Type",
+   "options": "\nFlat\nPer Head"
+  },
+  {
+   "fieldname": "cont_nonimmediate",
+   "fieldtype": "Currency",
+   "label": "Contribution/month"
+  },
+  {
+   "fieldname": "nonimmediate",
+   "fieldtype": "Table MultiSelect",
+   "label": "Members covered in this plan",
+   "options": "SWS Contribution Nonimmediate"
+  },
+  {
+   "fieldname": "sws_account_section",
+   "fieldtype": "Section Break",
+   "label": "SWS Account"
+  },
+  {
+   "fieldname": "bank",
+   "fieldtype": "Link",
+   "label": "Bank",
+   "options": "Bank"
+  },
+  {
+   "fieldname": "account_name",
+   "fieldtype": "Data",
+   "label": "Account Name"
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_account",
+   "fieldtype": "Data",
+   "label": "Bank Account"
+  }
+ ],
+ "issingle": 1,
+ "modified": "2023-09-15 13:57:44.710125",
+ "modified_by": "Administrator",
+ "module": "SWS",
+ "name": "SWS Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "SWS Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

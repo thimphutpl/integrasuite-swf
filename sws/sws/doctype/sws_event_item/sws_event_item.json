@@ -1,0 +1,42 @@
+{
+ "creation": "2021-05-21 16:28:59.059316",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "noof_years",
+  "amount"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 5,
+   "fieldname": "noof_years",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "No.of years as member",
+   "options": "\nWithin 1 year\nWithin 2 years\nWithin 3 years\nWithin 4 years\n5 years and above",
+   "reqd": 1
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 5,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Claim Payout",
+   "reqd": 1
+  }
+ ],
+ "istable": 1,
+ "modified": "2023-04-28 12:47:49.837050",
+ "modified_by": "Administrator",
+ "module": "SWS",
+ "name": "SWS Event Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

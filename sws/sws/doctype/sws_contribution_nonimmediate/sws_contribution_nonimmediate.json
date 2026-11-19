@@ -1,0 +1,31 @@
+{
+ "creation": "2021-05-24 15:18:44.220620",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "relationship"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "columns": 5,
+   "fieldname": "relationship",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Relationship",
+   "options": "Relationship"
+  }
+ ],
+ "istable": 1,
+ "modified": "2023-04-28 14:44:51.775267",
+ "modified_by": "Administrator",
+ "module": "SWS",
+ "name": "SWS Contribution Nonimmediate",
+ "owner": "Administrator",
+ "permissions": [],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

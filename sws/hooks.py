@@ -1,5 +1,7 @@
+
 app_name = "sws"
-app_title = "Sws"
+app_title = "SWS"
+app_logo_url = "/assets/sws/images/sws-logo.svg"
 app_publisher = "ttpl"
 app_description = "sws"
 app_email = "sherubrangdrel@thimphutechpark.bt"
@@ -11,15 +13,15 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "sws",
-# 		"logo": "/assets/sws/logo.png",
-# 		"title": "Sws",
-# 		"route": "/sws",
-# 		"has_permission": "sws.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+    {
+        "name": "sws",
+        "logo": "/assets/sws/images/sws-logo.svg",
+        "title": "SWS",
+       	"route": "/desk/sws-home",
+        # "has_permission": "sws.api.permission.has_app_permission",
+    }
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to

@@ -1,0 +1,92 @@
+{
+ "autoname": "field:sws_event",
+ "creation": "2018-04-30 19:39:21.195345",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sws_event",
+  "deceased",
+  "sb_claim_payout",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "sws_event",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "SWS Event",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "deceased",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Mark as Deceased"
+  },
+  {
+   "fieldname": "sb_claim_payout",
+   "fieldtype": "Section Break",
+   "label": "CLAIM PAYOUT DETAILS"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Payout Details",
+   "options": "SWS Event Item",
+   "reqd": 1
+  }
+ ],
+ "modified": "2023-04-28 12:45:39.481629",
+ "modified_by": "Administrator",
+ "module": "SWS",
+ "name": "SWS Event",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Administrator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "SWS Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "SWS User",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

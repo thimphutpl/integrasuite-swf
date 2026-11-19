@@ -1,0 +1,23 @@
+{
+ "app": "sws",
+ "creation": "2026-11-16 23:14:51.685296",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "sliders-duotone",
+   "link_to": "SWS Home",
+   "link_type": "Sidebar",
+   "title": "SWS Home"
+  }
+ ],
+ "modified": "2026-11-16 23:33:31.828779",
+ "modified_by": "Administrator",
+ "name": "h3kse5kg2k",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}
